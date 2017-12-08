@@ -1,4 +1,11 @@
 ## Editing the Components in ~projects/P5LP/ComponentsDev
+* Use "repo sync" to bring things up to date
+* cd to the desired Library
+* Issue a "git status"
+....
+$ git status
+HEAD detached at refs/heads/master
+....
 
 * After using "Repo sync" to fetch all the librarys +
  "Git status" shows that they are detached which means they are unsuitable for git add, git commit etc +
@@ -6,6 +13,11 @@
 
 ....
 $: git checkout master   or whatever branch one wishes to use
+....
+* To save changes use 
+....
 $: git commit -a
+....
+* 
 $: git push https://github.com/noeldiviney/CharLCD_I2C_Test.git  (in my case)
 ....
