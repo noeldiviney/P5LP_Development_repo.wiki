@@ -1,17 +1,19 @@
 ## Create the PSoC_5LP directory
 
 ....
-$: mkdir -p ~/projects/P5LP/ComponentsDev
-$: cd projects/P5LP/ComponentsDev
+$: mkdir -p ~/projects/P5LP
+$: cd projects/P5LP
 ....
 
-## Initialise the repositories for PSoC_5LP Components
+## Use Google repo to fetch and install the Component Libraries and Test Projects
+
+* repo init initialises the local git files
 
 ....
-$: repo init -u https://github.com/noeldiviney/P5LP_Comp_repo
+$: repo init -u https://github.com/noeldiviney/P5LP_Development_repo
 ....
 
-## Download the PSoC_5LP Component Libraries
+* repo sync does the actual fetch of all the files
 
 ....
 $: repo sync
@@ -33,7 +35,7 @@ image::images/OptionsDialog.gif[Options Dialog]
 * Ensure that "Projects Location" shows ~\projects\P5LP\ComponentsTest"
 * Now select "Project Management->Default Dependencies"
 * Navigate to "~\projects\P5LP\ComponentsDev"
-* Use the "New Entry" button to find and "open" each Libratiy's .cyprj file
+* Use the "New Entry" button to find and "open" each Library's .cyprj file
 
 ## When finished the "Project Management->Default Dependencies" dialog should look like the following
 
@@ -41,28 +43,21 @@ image::images/DefaultDependencies.gif[Default Dependencies]
 
 * When finished press "Ok" to close the dialog
 
-## Create "Empty Schematic" project
+## Initialise the Component Libraries in PSoC Creator
 
-* Use "File->New->Project" to launch the "Create Project" dialog
-* Select "Target device"
-* Select "PSoC 5LP" and "CY8C5888LTQ-LP097"   and  "next" btn
-* Select "Empty Schematic" and "next" btn
-* Select "Finish" btn to launch the new project
-* In "Project Explorer" Window double click on the "TopDesign.cysch"
-* In the "Component Catalog" window on the right select "CDC" tab
+* To do this one has to first creat a new project
+* Launch PSoC Creator if not already launched
+* File->New->Project
+* Select Target device. PSoC 5LP, CY8C5888LTQ-LP097 and "Next" btn
+* Select Empty schematic and "Next" btn
+* Enter Workspace name = "CheckLibs"
+* Ensure that Location is your "cygwin home"\projects\P5LP\ComponentsTest" per above
+* Enter Project name = "CheckLibs" and "Finish" btn
+* When Project is created select the "CDC" tab on the right (Component Catalog)
 
 ## The "Component Catalog" tree should look like
 
 image::images/CDC_Catalog.gif[Component Catalog]
 
-#* Editing the Components in ~projects/P5LP/ComponentsDev
+## We are now "Good To Go"
 
-* After using "Repo sync" to fetch all the librarys +
- "Git status" shows that they are detached which means they are unsuitable for git add, git commit etc +
- To get around this it is necessary to use the following  Git commands.
-
-....
-$: git checkout master   or whatever branch one wishes to use
-$: git commit -a
-$: git push https://github.com/noeldiviney/CharLCD_I2C_Test.git  (in my case)
-....
