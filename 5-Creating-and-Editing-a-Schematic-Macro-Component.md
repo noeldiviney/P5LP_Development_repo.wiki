@@ -1,7 +1,8 @@
 ## Creating and Editing a Schematic Macro Component
 
 * Issue a "repo sync" from ~/projects/P5LP directory
-* Navigate to the Schematic Macro Libray +
+* Navigate to the Schematic Macro Libray
+
 ....
 $ git checkout master
 Switched to branch 'master'
