@@ -60,7 +60,7 @@ image::images/DefaultDependencies.gif[Default Dependencies]
 image::images/CDC_Catalog.gif[Component Catalog]
 
 ## To Edit or Create new Components and/or Test Projects
-https://github.com/noeldiviney/P5LP_Development_repo/wiki/4-Editing-Component-Libraries-and-Test-Projects[see]
+https://github.com/noeldiviney/P5LP_Development_repo/wiki/4-Editing-Component-Libraries-and-Test-Projects[see next Page]
 
 
 ## We are now "Good To Go"
