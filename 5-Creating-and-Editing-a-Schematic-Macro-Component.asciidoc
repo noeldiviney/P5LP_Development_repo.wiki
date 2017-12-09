@@ -13,3 +13,17 @@ $ git checkout master
 * In the "Add Component item" dialog select "Add blank schematic" and enter Component Name
 * Select "Create New"
 * Populate the schematic with the desired Components using drag'n drop from Component Catalog
+* When finished use the "Select" btn to group all the Components
+* Right click on the selection and select "Generate Macro"
+* Select the new ".cymacro" tab and right click on the canvas to select "Properties"
+* Navigate to the "Doc.CatalogPlacement" line and select the "..." btn
+* Define where the schematic Macro will be listed in the "Component Catalog"
+* In cygwin64 terminal  use git to add the changes
+* git status will prompt what is required
+....
+git status
+....
+* Issue git push and follow the prompt to push the changes to Github
+* Issue a "repo sync" fetch the changed libraries
+
+## All done Back to PSoC Creator to check the Component Catalog to confirm
