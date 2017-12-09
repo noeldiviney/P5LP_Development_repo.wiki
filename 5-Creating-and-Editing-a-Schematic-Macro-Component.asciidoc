@@ -7,3 +7,7 @@ $ git checkout master
  Switched to branch 'master'
  Your branch is up to date with 'ND_P5LP_Sch_Macro_lib/master'.
 ....
+* Launch PSoC Creator and open "ND_P5LP_Sch_Macro_lib"
+* In the Project Explorer window right click on the "Project"
+* Select "Add Component item"
+* In the "Add Component item" dialog select "Add blank schematic" and enter Component Name
