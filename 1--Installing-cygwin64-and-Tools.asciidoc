@@ -75,11 +75,12 @@ $ unzip AsciidocFX_Windows.zip
 * Launch your favourite Editor and input the following
  
 ....
- #!/bin/sh 
+#!/bin/sh 
+exec_path="~/bin/AsciidocFX-160/AsciidocFX.exe"
 FILE=`cygpath -a -w $1`
-"/home/noel/bin/editor/AsciidocFX/AsciidocFX.exe" "$FILE"
+exec $exec_path "$FILE"
 ....
-* Don't forget to change "/home/noel/bin" to that of your "path"
+
 * Save as "asciidocfx"
 
 ## Launching AsciidocFX from Command line
